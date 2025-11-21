@@ -1,0 +1,46 @@
+.inicio{
+    height: 100vh;
+    background-image: url('../images/inicio.jpg');
+    /* Para cubrir el fondo al 100 con otros formatos */
+    background-size: cover;
+}
+
+.inicio-titulo{
+    color: white;
+    margin-top: 40%;
+}
+
+.kanye-img {
+    border-radius: 15px;
+    width: 60%;
+    object-fit: cover;
+}
+
+/* SERVICIOS */
+.kanye2-img {
+    border-radius: 15px;
+    width: 80%;
+    object-fit: cover;
+}
+
+.kanye3-img {
+    border-radius: 15px;
+    width: 80%;
+    object-fit: cover;
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    color: white;
+    padding: 50px;
+}
+
+.fab {
+    color: white;
+    font-size: 1.6em;
+}
+
+.fab:hover {
+    color: rgb(40, 9, 107);
+}
